@@ -1,0 +1,127 @@
+/* General Wrapper */
+.profile-wrapper {
+  background-color: #ffffff;
+  min-height: 100vh;
+  padding-top: 100px;
+  color: #1a1a1a;
+}
+
+.gold-text { color: #c5a059; }
+.tracking-widest { letter-spacing: 0.25em; }
+.s-small { font-size: 0.75rem; }
+.letter-spacing-1 { letter-spacing: 1px; }
+
+/* Identity Card & Photo */
+.identity-card {
+  background: #fdfbf7;
+  border-radius: 20px;
+  border: 1px solid #f0e6d2;
+}
+
+.avatar-container {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  cursor: pointer;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #c5a059;
+  padding: 5px;
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.upload-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.avatar-container:hover .upload-overlay { opacity: 1; }
+
+.membership-status {
+  background: #1a1a1a;
+  color: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+/* Luxury Product Cards */
+.luxury-product-card {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.luxury-product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+  border-color: #c5a059;
+}
+
+.product-img {
+  aspect-ratio: 1/1;
+  background: #f9f9f9;
+  overflow: hidden;
+}
+
+.product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.6s;
+}
+
+.luxury-product-card:hover .product-img img { transform: scale(1.08); }
+
+/* Buttons & Links */
+.btn-shop {
+  background: #1a1a1a;
+  color: white;
+  border-radius: 50px;
+  padding: 12px;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.btn-shop:hover {
+  background: #c5a059;
+  color: white;
+}
+
+.btn-logout-minimal {
+  background: none;
+  border: none;
+  color: #888;
+  text-decoration: underline;
+  font-size: 0.8rem;
+}
+
+.empty-selection-box {
+  border: 1px dashed #c5a059;
+  border-radius: 20px;
+  background: #fdfbf7;
+}
+
+.empty-selection-box i { font-size: 2.5rem; color: #c5a059; }
+
+.gold-link {
+  color: #c5a059;
+  text-decoration: none;
+  font-weight: bold;
+}

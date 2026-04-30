@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+.footer {
+  background: #ffffff;
+  color: #1f1f1f;
+  border-top: 3px solid #D4AF37; /* Khat ghlid chwiya bach i-biyan l-fakhama */
+  font-family: 'Montserrat', sans-serif;
+  padding-top: 80px !important; /* Zidt f l-height dial l-foq */
+  padding-bottom: 40px !important; /* Zidt f l-height dial l-te7t */
+  
+}
+
+.footer-brand {
+  color: #D4AF37;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  font-size: 1.6rem;
+}
+
+.footer-heading {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  color: #D4AF37;
+  position: relative;
+}
+
+/* Khat sghir t-7t kol Heading */
+.footer-heading::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 35px;
+  height: 2px;
+  background-color: #D4AF37;
+}
+
+.footer-text {
+  color: #1f1f1f;
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #1f1f1f;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.footer-links a:hover {
+  color: #D4AF37;
+  transform: translateX(5px); /* Def3a sghira l-limen melli t-7etti l-far */
+}
+
+.social-icons a {
+  font-size: 1.4rem;
+  color: #1f1f1f;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #D4AF37;
+}
+
+.gold-text {
+  color: #D4AF37;
+}
+
+.border-gold {
+  border-color: #D4AF37 !important;
+}
+
+.footer-bottom {
+  color: #7a7a7a;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+}

@@ -1,0 +1,65 @@
+.reviews-wrapper {
+  /* ✅ Had s-stora huma li k-i-ba3dou l-content 3la l-Navbar fixed */
+  padding-top: 120px !important; 
+  padding-bottom: 100px !important;
+  min-height: 100vh;
+  background-color: #fcfcfc;
+}
+
+.gold-text {
+  color: #D4AF37;
+}
+
+.tracking-wider {
+  letter-spacing: 3px;
+}
+
+/* Divider Gold t-7t l-unwan */
+.gold-divider {
+  width: 60px;
+  height: 3px;
+  background-color: #D4AF37;
+  border-radius: 2px;
+}
+
+/* Design dial l-Card */
+.review-card {
+  background: #ffffff;
+  border-radius: 20px !important;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(212, 175, 55, 0.1) !important;
+}
+
+.review-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(212, 175, 55, 0.1) !important;
+  border-color: #D4AF37 !important;
+}
+
+.review-comment {
+  color: #4f4f4f;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  font-style: italic;
+  position: relative;
+}
+
+.quote-icon i {
+  font-size: 2rem;
+}
+
+.empty-reviews {
+  background: white;
+  border: 1px dashed #D4AF37;
+  border-radius: 20px;
+}
+
+/* Animation khfifa */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.review-card {
+  animation: fadeIn 0.6s ease-out;
+}

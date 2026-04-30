@@ -1,0 +1,82 @@
+.shop-wrapper {
+  /* ✅ Espace m3a l-Navbar fixed */
+  padding-top: 130px !important;
+  padding-bottom: 100px;
+  background-color: #fcfcfc;
+  min-height: 100vh;
+}
+
+.gold-text {
+  color: #D4AF37;
+}
+
+.gold-divider {
+  width: 50px;
+  height: 2px;
+  background-color: #D4AF37;
+}
+
+/* ✅ Hadu huma li k-i-khalliw les cards m9addīn (Same Size) */
+.product-card {
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(212, 175, 55, 0.1) !important;
+}
+
+/* ✅ M9adi l-image bach ma-t-khreghch l-3bar */
+.product-img-container {
+  height: 400px;
+  overflow: hidden;
+  background-color: #f8f8f8;
+}
+
+.product-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Bach l-images i-jīw m-centryīn */
+  transition: transform 0.5s ease;
+}
+/* 3. Zidna chwiya f l-3ord dial l-Card f les écrans kbar */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1300px; /* ✅ Kabbarna l-container kaml bach l-moujanat i-welliw kbar */
+  }
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+/* ✅ Bach l-bouton dima i-ji l-te7t nican f nefs l-khat */
+.card-body {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.btn-add-cart {
+  background-color: #D4AF37;
+  color: white;
+  border: none;
+  width: 200px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  margin-top: auto; /* ✅ Forces the button to the bottom */
+  border-radius: 35px;
+  margin-left: 75px;
+}
+
+.btn-add-cart:hover {
+  background-color: #b8962d;
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}

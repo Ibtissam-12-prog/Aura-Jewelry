@@ -1,0 +1,161 @@
+/* 1. Importation des Fonts Elegants */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap');
+
+:host {
+  display: block;
+  /* Font l-asasi hwa Montserrat */
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* 2. Navbar Container */
+.aura-navbar {
+  background: rgba(255, 255, 255, 0.98) !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.4); /* Khat r-9iq k-i-ban elegant */
+  padding: 0.8rem 0;
+  z-index: 1050;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  height: 85px;
+  display: flex;
+  align-items: center;
+}
+
+/* 3. Logo (AURA BIJOUX) - Playfair Display l l-fakhama */
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  color: #D4AF37 !important;
+  letter-spacing: 0.25em;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+/* 4. Menu Links - Centrés au MILIEU */
+.custom-nav-links {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.nav-link {
+  color: #1a1a1a !important;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: 0.75rem; /* N-9asna chwiya f size */
+  letter-spacing: 0.15em;
+  margin: 0 12px !important; /* N-9asna l-gap hna (kānt 20px) */
+  padding: 0.5rem 0;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Animation khfifa t-7t l-menu */
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: 0;
+  left: 0;
+  background-color: #D4AF37;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: #D4AF37 !important;
+  transform: translateY(-1px);
+}
+
+/* 5. Bouton Shop Now - A l'extrême GAUCHE (Yassar dyalk) */
+.btn-shop-now {
+  background-color: #D4AF37;
+  color: #ffffff !important;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.65rem; /* S-gharnah chwiya */
+  letter-spacing: 0.1em;
+  border-radius: 50px;
+  border: 1px solid #D4AF37;
+  padding: 7px 18px; /* N-9asna l-padding (l-width dyalha) */
+  transition: all 0.4s ease;
+  white-space: nowrap;
+}
+
+.btn-shop-now:hover {
+  background-color: transparent;
+  color: #D4AF37 !important;
+  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.2);
+  transform: translateY(-2px);
+}
+
+/* 6. Responsive Mobile Menu */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: #ffffff;
+    margin-top: 1rem;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    text-align: center;
+  }
+  
+  .custom-nav-links {
+    margin: 10px 0 !important;
+  }
+
+  .btn-shop-now {
+    width: 100%;
+    margin-top: 15px;
+  }
+}
+
+.navbar-toggler {
+  border: none !important;
+}
+
+.gold-text {
+  color: #D4AF37 !important;
+}
+/* Style Déconnexion - Copy dyal Shop Now bach i-koun nefs l-style */
+.btn-deconnexion {
+    background-color: #D4AF37; /* Dahbi m-3mmer */
+    color: #ffffff !important; /* Katba b l-byad */
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+    border-radius: 50px;
+    border: 1px solid #D4AF37;
+    padding: 7px 18px; /* Width sghira kima bghiti */
+    transition: all 0.4s ease;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.btn-shop-now:hover, .btn-deconnexion:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(212, 175, 55, 0.2);
+}
+
+.btn-shop-now:hover {
+  background-color: transparent;
+  color: #D4AF37 !important;
+}
+
+.btn-deconnexion:hover {
+    background-color: #ffffff; /* Hover b l-byad */
+    color: #D4AF37 !important; /* L-katba t-rj3 dahbiya */
+    border: 1px solid #D4AF37; /* I-bqa l-itār dahbi */
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.2);
+    transform: translateY(-2px);
+}
+/* 7iyyedna l-profile-circle 7it ma-bqinach m-7tajinou */
+
+
+.gold-text {
+    color: #d4af37 !important;
+}

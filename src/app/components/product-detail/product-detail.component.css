@@ -1,0 +1,27 @@
+.review-section {
+  background: #ffffff;
+  border: 1px solid rgba(212, 175, 55, 0.12);
+}
+
+.review-card {
+  border-radius: 1rem;
+  background: #fbfbfb;
+}
+
+.rating-stars span {
+  font-size: 1.05rem;
+  color: #e4e4e4;
+  margin-left: 0.1rem;
+}
+
+.rating-stars span.filled {
+  color: #D4AF37;
+}
+
+.review-card .card-body {
+  padding: 1.4rem 1.2rem;
+}
+
+.review-section h4 {
+  letter-spacing: 0.08em;
+}

@@ -1,0 +1,150 @@
+/* ✅ 1. Espace pour la Navbar fixed et Global */
+.home-wrapper {
+  padding-top: 80px; /* Ba3di 3la navbar */
+  background-color: #ffffff;
+}
+
+.hero-section {
+  position: relative;
+  /* ✅ Had l-irtifa3 hwa li monasib l hero section kbiira */
+  height: 85vh; 
+  
+  /* ✅ Bedli l-lien b d-tswira li bghiti nican */
+  background-image: url('https://i.pinimg.com/736x/57/1f/cd/571fcd8d7db116998893e97c0f1515ce.jpg');
+  
+  /* ✅ Had s-stora huma s-serr bach t-ji m9adda: */
+  background-size: cover;      /* T-ghatti l-msa7a kamla bla ma t-déforma */
+  background-position: center;  /* Dima t-koun m-centrya f l-west */
+  background-repeat: no-repeat;
+  
+  background-attachment: fixed; 
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45); /* Assombrit l'image pour la lisibilité */
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-shadow: 2px 2px 15px rgba(0,0,0,0.4);
+}
+
+.gold-text {
+  color: #D4AF37 !important;
+  letter-spacing: 5px;
+}
+
+.gold-divider {
+  width: 100px;
+  height: 3px;
+  background-color: #D4AF37;
+  border-radius: 5px;
+}
+
+.btn-hero-gold {
+  background-color: #D4AF37;
+  color: white;
+  border-radius: 50px;
+  border: none;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: 0.4s ease;
+}
+
+.btn-hero-gold:hover {
+  background-color: #b8962d;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
+}
+
+/* ✅ 3. Newsletter Section */
+.newsletter-section {
+  background-color: #fcf8f0; 
+  border-radius: 30px;
+  margin: 0 20px; /* Chwiya dyal l-espace f l-janb */
+}
+
+.rounded-start-pill {
+  border-top-left-radius: 50px !important;
+  border-bottom-left-radius: 50px !important;
+}
+
+.rounded-end-pill {
+  border-top-right-radius: 50px !important;
+  border-bottom-right-radius: 50px !important;
+}
+
+/* ✅ 4. Best-Sellers & Cards */
+.gold-underline {
+  width: 80px;
+  height: 4px;
+  background-color: #D4AF37;
+  border-radius: 2px;
+}
+
+.product-card {
+  transition: all 0.4s ease;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: white;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(212, 175, 55, 0.15) !important;
+}
+
+.img-container {
+  width: 100%;
+  height: 380px; /* Kabbarna d-tsawr kima bghiti */
+  overflow: hidden;
+  padding: 0; /* 7eyyedna padding bach tswira t-ched l-card kamla */
+}
+
+.img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.6s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+.btn-outline-gold {
+  border: 2px solid #D4AF37;
+  color: #D4AF37;
+  font-weight: bold;
+  border-radius: 50px;
+  transition: 0.3s;
+  width: 100%; /* Bach l-bouton i-ji kbir */
+}
+
+.btn-outline-gold:hover {
+  background-color: #D4AF37;
+  color: white;
+}
+
+.card-body {
+  flex-grow: 1;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}

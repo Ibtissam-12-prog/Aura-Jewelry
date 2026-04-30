@@ -1,0 +1,40 @@
+<nav class="navbar navbar-expand-lg aura-navbar fixed-top">
+  <div class="container-fluid px-5">
+    
+    <a class="navbar-brand" routerLink="/">AURA JEWELERY</a>
+
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav mx-auto custom-nav-links">
+        <li class="nav-item"><a class="nav-link" routerLink="/">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" routerLink="/products">Collection</a></li>
+        <li class="nav-item"><a class="nav-link" routerLink="/reviews">Avis</a></li>
+        
+        <li class="nav-item" *ngIf="isLoggedIn()"><a class="nav-link" routerLink="/profile">Mon Profil</a></li>
+      </ul>
+
+      <div class="d-flex align-items-center gap-3">
+        <!-- Icon dyal Shopping Cart m3a Badge -->
+        <!-- Icon dyal l-Panier -->
+<a routerLink="/cart" class="nav-link position-relative d-inline-block me-3" style="cursor: pointer;">
+  <i class="fas fa-shopping-cart gold-text" style="font-size: 1.5rem;"></i>
+  
+  <!-- Had l-badge ghadi i-ji daba fo9 l-icon nishan -->
+  <span *ngIf="cartCount > 0" 
+        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+        style="font-size: 0.65rem; padding: 0.4em 0.6em;">
+    {{ cartCount }}
+  </span>
+</a>
+
+        <button class="btn btn-shop-now" routerLink="/products">Shop Now</button>
+
+        <a *ngIf="!isLoggedIn()" routerLink="/login" class="nav-link gold-text fw-bold">Se connecter</a>
+
+        <button *ngIf="isLoggedIn()" class="btn-deconnexion" (click)="logout()">
+          Déconnexion
+        </button>
+      </div>
+
+    </div>
+  </div>
+</nav>

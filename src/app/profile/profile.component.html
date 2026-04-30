@@ -1,0 +1,82 @@
+<div class="profile-wrapper" *ngIf="user">
+  <div class="container py-5">
+    
+    <!-- Section 1: Header Elegance -->
+    <div class="row mb-5 align-items-end">
+      <div class="col-md-8">
+        <span class="gold-text tracking-widest text-uppercase s-small fw-bold">Espace Privilège</span>
+        <h1 class="display-5 fw-light mt-2">Votre Univers <span class="fw-normal">AURA</span></h1>
+      </div>
+      <div class="col-md-4 text-md-end">
+        <button class="btn-logout-minimal" (click)="logout()">Déconnexion</button>
+      </div>
+    </div>
+
+    <div class="row g-5">
+      <!-- Section 2: Sidebar (Identity) -->
+      <div class="col-lg-4">
+        <div class="identity-card p-4 text-center sticky-top" style="top: 110px;">
+          
+          <!-- Had l-div hiya li melli k-t-clicli 3liha k-t-t7el l-blassa d tsawer -->
+          <div class="avatar-container mx-auto mb-4" (click)="fileInput.click()" style="cursor: pointer;">
+            
+            <!-- St3melt lien dynamic bach t-faday 404 Not Found -->
+            <img [src]="profileImage ? profileImage : 'https://ui-avatars.com/api/?name=' + user.fullname + '&background=random'" 
+                 class="profile-img">
+
+            <div class="upload-overlay">
+              <i class="bi bi-camera"></i>
+              <span>Changer</span>
+            </div>
+
+            <!-- Hidden input li k-i-khdem m3a l-PC -->
+            <input #fileInput type="file" (change)="onPhotoSelected($event)" style="display: none" accept="image/*">
+          </div>
+          
+          <h4 class="fw-bold mb-1 letter-spacing-1">{{ user.fullname }}</h4>
+          <p class="text-muted small mb-4">{{ user.email }}</p>
+          
+          <div class="membership-status">
+            <small>STATUT COMPTE</small>
+            <p class="mb-0 gold-text fw-bold">MEMBRE ÉCLAT</p>
+          </div>
+
+          <div class="d-grid mt-4">
+            <button class="btn btn-shop" routerLink="/products">Explorer la Collection</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 3: Main Content -->
+      <div class="col-lg-8">
+        <div class="section-header d-flex justify-content-between align-items-center mb-4">
+          <h3 class="fw-light mb-0">Ma Sélection <span class="text-muted">({{ cartItems?.length || 0 }})</span></h3>
+        </div>
+
+        <div class="row g-4" *ngIf="cartItems && cartItems.length > 0; else noItems">
+          <div class="col-md-6" *ngFor="let item of cartItems">
+            <div class="luxury-product-card">
+              <div class="product-img">
+                <!-- Fallback l tswira d product ila makantch -->
+                <img [src]="item.imageUrl || 'https://via.placeholder.com/300'" class="img-fluid">
+              </div>
+              <div class="product-details p-3">
+                <h6 class="mb-1 text-uppercase letter-spacing-1">{{ item.name }}</h6>
+                <p class="gold-text fw-bold mb-0">{{ item.price }} DH</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <ng-template #noItems>
+          <div class="empty-selection-box text-center py-5">
+            <i class="bi bi-gem mb-3" style="font-size: 2rem; color: #d4af37;"></i>
+            <p class="text-muted">Vous n'avez pas encore d'articles dans votre sélection.</p>
+            <a routerLink="/products" class="gold-link">Commencer vos achats →</a>
+          </div>
+        </ng-template>
+      </div>
+    </div>
+
+  </div>
+</div>

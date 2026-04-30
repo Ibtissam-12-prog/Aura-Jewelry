@@ -1,0 +1,82 @@
+.hero-section {
+  min-height: 720px;
+  background: linear-gradient(180deg, #fff8f3 0%, #fffaf7 40%, #f6ede8 100%);
+}
+
+.hero-section .eyebrow {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #D4AF37;
+  margin-bottom: 1rem;
+}
+
+.hero-section h1 {
+  color: #1f1f1f;
+}
+
+.hero-section p {
+  color: #5a5a5a;
+}
+
+.hero-section .btn-dark {
+  background: #212121;
+  border-color: #212121;
+}
+
+.hero-section .btn-outline-dark {
+  color: #212121;
+  border-color: #212121;
+}
+
+.hero-section .btn-outline-dark:hover,
+.hero-section .btn-outline-dark:focus {
+  background: rgba(212, 175, 55, 0.08);
+  color: #1f1f1f;
+}
+
+.hero-card {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.services-section {
+  background: #f8f2ee;
+}
+
+.service-card {
+  background: #ffffff;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(46, 49, 54, 0.08);
+}
+
+.section-header .eyebrow {
+  color: #D4AF37;
+}
+
+.section-header h2 {
+  font-size: 2.25rem;
+  margin-top: 0.75rem;
+  color: #1f1f1f;
+}
+
+.section-header p {
+  color: #676767;
+}
+
+@media (max-width: 767px) {
+  .hero-section {
+    min-height: auto;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+}

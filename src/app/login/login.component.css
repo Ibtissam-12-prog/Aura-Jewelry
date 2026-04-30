@@ -1,0 +1,122 @@
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fcfcfc;
+  padding: 100px 20px; /* Espace khfif bach may-wellich m-ziyyer */
+}
+
+.login-card {
+  background: white;
+  /* ✅ N-9asna men l-padding (Top/Bottom) bach may-jich twil bzaf */
+  padding: 30px 50px !important; 
+  
+  border-radius: 25px;
+  width: 550px;
+  
+  /* ✅ Zidna f l-3ord (Largeur) kima bghiti */
+
+  
+  border: 1px solid #eeeeee;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05) !important;
+  position: relative;
+  z-index: 10;
+}
+/* Style des Onglets (Tabs) */
+.tab-switcher {
+  display: flex;
+  background: #f8f9fa;
+  border-radius: 15px;
+  padding: 6px;
+  border: 1px solid #e0e0e0;
+}
+h3.fw-bold {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #1a1a1a;
+  border-bottom: 2px solid #D4AF37; /* L-khatt l-dahbi dial AURA */
+  display: inline-block;
+}
+
+.tab-switcher button {
+  flex: 1;
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: 0.4s ease;
+  background: transparent;
+  color: #555;
+}
+
+.tab-switcher button.active {
+  background: #D4AF37; /* Marron chaud de l'image */
+  color: white;
+}
+
+/* Titre principal */
+.form-title {
+  color: #1A1A1A; /* Rose Gold */
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-size: 1.8rem;
+}
+
+/* Style des champs de saisie */
+.custom-input {
+  border-radius: 12px;
+  border: 1.5px solid #333333;
+  padding: 12px 18px; /* Padding sghir bach may-kounch twil */
+  font-size: 1rem;
+}
+
+.custom-input:focus {
+  border-color: #d8b09b;
+  box-shadow: none;
+}
+
+/* Boutons */
+.btn-login-submit {
+  background: #1A1A1A;
+  color: white;
+  border: none;
+  padding: 10px 80px; /* Zidt fl-3ord dial l-bouton */
+  border-radius: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-login-submit:hover {
+  background: #cba391;
+  transform: scale(1.02);
+}
+
+.btn-get-profile {
+  background: #1A1A1A;
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Liens */
+.footer-link-text {
+  font-size: 0.95rem;
+  color: #666;
+  margin-top: 15px;
+}
+
+.register-link {
+  color: #1A1A1A;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.register-link:hover {
+  text-decoration: underline;
+}

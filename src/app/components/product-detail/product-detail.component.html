@@ -1,0 +1,27 @@
+<div class="container mt-5" *ngIf="product">
+  <div class="row">
+    <div class="col-md-6">
+      <img [src]="product.image" class="img-fluid rounded shadow">
+    </div>
+    <div class="col-md-6">
+      <h2>{{ product.name }}</h2>
+      <p>{{ product.description }}</p>
+      <h3 class="text-primary">{{ product.price }} MAD</h3>
+
+      <button type="button" 
+              class="btn btn-warning btn-lg mt-3" 
+              (click)="addToCart(product)">
+        Ajouter au Panier
+      </button>
+    </div>
+  </div>
+
+  <hr class="my-5">
+
+  <div class="row mt-5" *ngIf="product.id">
+    <div class="col-12">
+      <h3 class="mb-4">Les avis de nos clients</h3>
+      <app-review-list [productId]="product.id"></app-review-list>
+    </div>
+  </div>
+</div>

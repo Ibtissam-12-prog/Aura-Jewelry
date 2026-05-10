@@ -19,6 +19,18 @@
   display: flex;
   align-items: center;
 }
+.custom-nav-links .nav-link {
+    font-family: 'Playfair Display', serif; /* Aw l-font li khddama bih f l-site */
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1.2px;
+    font-weight: 500;
+}
+
+/* Ila kanti dayra span aw a khass l-dashboard */
+.admin-link {
+    color: #000 !important; /* Aw l-lon dyal l-links l-okhrin */
+}
 
 /* 3. Logo (AURA BIJOUX) - Playfair Display l l-fakhama */
 .navbar-brand {
@@ -158,4 +170,26 @@
 
 .gold-text {
     color: #d4af37 !important;
+}
+.admin-link {
+    font-family: 'Playfair Display', serif !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.15em !important;
+    font-weight: 500 !important;
+    color: #1a1a1a !important; /* Machi b l-7mar, i-bqa class nishan */
+}
+
+.admin-link:hover {
+    color: #D4AF37 !important;
+}
+
+/* Fix sghir l l-profile circle bach ma-t-khssrch l-layout */
+.profile-circle {
+    display: flex;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.profile-circle:hover {
+    transform: scale(1.1);
 }

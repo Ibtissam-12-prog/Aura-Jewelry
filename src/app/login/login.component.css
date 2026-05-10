@@ -120,3 +120,20 @@ h3.fw-bold {
 .register-link:hover {
   text-decoration: underline;
 }
+.btn-outline-gold {
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  background: transparent;
+  transition: 0.3s;
+}
+
+.active-role {
+  background-color: #d4af37 !important;
+  color: white !important;
+  font-weight: bold;
+}
+
+.role-selector {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+}

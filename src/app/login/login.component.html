@@ -1,28 +1,40 @@
 <div class="login-wrapper">
   <div class="login-container">
-    <div class="login-card shadow-sm">
+    <div class="login-card shadow-sm p-4">
       
-      <!-- VIEW: LOGIN -->
+      <div class="role-selector d-flex justify-content-center gap-2 mb-4">
+        <button type="button" 
+                class="btn btn-outline-gold flex-grow-1" 
+                [class.active-role]="selectedRole === 'ADMIN'"
+                (click)="setRole('ADMIN')">
+          Admin
+        </button>
+        <button type="button" 
+                class="btn btn-outline-gold flex-grow-1" 
+                [class.active-role]="selectedRole === 'USER'"
+                (click)="setRole('USER')">
+          User
+        </button>
+      </div>
+
       <div *ngIf="isLoginView">
         <h2 class="form-title text-center mb-4">Connexion</h2>
         <form (ngSubmit)="onLogin()">
           <div class="mb-3">
-            <!-- Badli loginData.username b loginData.email bach t-matchi l-Backend -->
             <input type="email" class="form-control custom-input" [(ngModel)]="loginData.email" name="email" placeholder="E-mail" required>
           </div>
           <div class="mb-4">
             <input type="password" class="form-control custom-input" [(ngModel)]="loginData.password" name="password" placeholder="Mot de passe" required>
           </div>
           <div class="text-center">
-            <button type="submit" class="btn btn-login-submit mb-3">Se connecter</button>
+            <button type="submit" class="btn btn-login-submit mb-3 w-100">Se connecter</button>
           </div>
           <p class="text-center footer-link-text">
-            Vous n'avez pas de compte ? <span class="register-link" (click)="toggleView(false)">S'inscrire</span>
+            Vous n'avez pas de compte ? <span class="register-link text-primary" style="cursor:pointer" (click)="toggleView(false)">S'inscrire</span>
           </p>
         </form>
       </div>
 
-      <!-- VIEW: REGISTER -->
       <div *ngIf="!isLoginView">
         <h2 class="form-title text-center mb-4">Inscription</h2>
         <form (ngSubmit)="onRegister()">
@@ -39,10 +51,10 @@
             <input type="password" class="form-control custom-input" name="confirmPassword" [(ngModel)]="registerData.confirmPassword" placeholder="Confirmer" required>
           </div>
           <div class="text-center">
-            <button type="submit" class="btn btn-login-submit mb-3">Créer mon compte</button>
+            <button type="submit" class="btn btn-login-submit mb-3 w-100">Créer mon compte</button>
           </div>
           <p class="text-center footer-link-text">
-            Déjà inscrit ? <span class="register-link" (click)="toggleView(true)">Se connecter</span>
+            Déjà inscrit ? <span class="register-link text-primary" style="cursor:pointer" (click)="toggleView(true)">Se connecter</span>
           </p>
         </form>
       </div>

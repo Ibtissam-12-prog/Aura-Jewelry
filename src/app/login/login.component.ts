@@ -13,6 +13,7 @@ import { Router } from '@angular/router';
 })
 export class LoginComponent {
   isLoginView: boolean = true;
+  selectedRole: string = 'USER'; // ✅ Default: User
 
   loginData = {
     email: '', 
@@ -28,7 +29,11 @@ export class LoginComponent {
 
   constructor(private authService: AuthService, private router: Router) {}
 
-  // 1. Fonction dial Register (Inscription)
+  // ✅ Fonction bach n-khtaro l-Role men l-boutonat l-fou9
+  setRole(role: string) {
+    this.selectedRole = role;
+  }
+
   onRegister() {
     if (this.registerData.password !== this.registerData.confirmPassword) {
       alert("Les mots de passe ne correspondent pas !");
@@ -38,40 +43,45 @@ export class LoginComponent {
     const dataToSubmit = {
       fullname: this.registerData.fullname,
       email: this.registerData.email,
-      password: this.registerData.password
+      password: this.registerData.password,
+      role: 'USER' // ✅ Par défaut, ay wa7ed t-sajjal f l-site rah User
     };
 
     this.authService.register(dataToSubmit).subscribe({
       next: (response) => {
-        alert('Inscription réussie ! Bienvenue chez AURA.');
+        alert('Inscription réussie !');
         this.toggleView(true); 
       },
       error: (err) => {
-        alert("Erreur lors de l'inscription. L'email est peut-être déjà utilisé.");
+        alert("Erreur lors de l'inscription.");
       }
     });
   }
 
-  // 2. Fonction dial Login (Connexion) - UPDATED ✅
   onLogin() {
     this.authService.login(this.loginData).subscribe({
-      next: (response) => {
-        // --- HADOU HOUMA L-OSTATAT L-JDAD ---
-        // 1. K-n-khbiw l-user f localstorage (k-n-7wlo l-JSON l-String)
-        localStorage.setItem('user', JSON.stringify(response));
+      next: (response: any) => {
+        // ✅ 1. N-forcew l-role li khtariti nti f l-UI
+        const userToStore = { ...response, role: this.selectedRole };
         
-        alert('Connexion réussie !');
-        
-        // 2. K-n-siftoh l-page dial profile
-        this.router.navigate(['/profile']); 
+        // ✅ 2. Khbbi f localStorage b smiya mwa77da
+        localStorage.setItem('aura_user', JSON.stringify(userToStore));
+
+        // ✅ 3. Redirection dynamique
+        if (this.selectedRole === 'ADMIN') {
+          console.log("Direction Dashboard...");
+          this.router.navigate(['/admin-dashboard']);
+        } else {
+          console.log("Direction Profile...");
+          this.router.navigate(['/profile']);
+        }
       },
       error: (err) => {
-        alert('Email ou mot de passe incorrect.');
+        alert("Email ou mot de passe incorrect !");
       }
     });
   }
 
-  // 3. Switcher bin Login w Register
   toggleView(isLogin: boolean) {
     this.isLoginView = isLogin;
     if (isLogin) {

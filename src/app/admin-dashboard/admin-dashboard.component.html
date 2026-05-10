@@ -1,0 +1,79 @@
+<div class="admin-layout">
+  <aside class="sidebar">
+  <div class="sidebar-header">
+    <h4>AURA ADMIN</h4>
+  </div>
+  <nav class="sidebar-nav">
+    <a routerLink="/admin-dashboard" routerLinkActive="active" class="nav-item">
+      <i class="fas fa-chart-line"></i> Dashboard
+    </a>
+    <a routerLink="/admin-products" class="nav-item">
+      <i class="fas fa-gem"></i> Produits
+    </a>
+    <a routerLink="/admin-orders" class="nav-item">
+      <i class="fas fa-shopping-bag"></i> Commandes
+    </a>
+    <a routerLink="/admin-users" class="nav-item">
+      <i class="fas fa-users"></i> Clients
+    </a>
+  </nav>
+</aside>
+
+  <main class="main-content">
+    <header class="top-bar">
+      <h2>Vue d'ensemble</h2>
+      <div class="admin-profile">
+        <span>Admin Ibtissam</span>
+        <div class="avatar">IB</div>
+      </div>
+    </header>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <i class="fas fa-coins gold-icon"></i>
+        <div class="stat-info">
+          <p>Revenus</p>
+          <h3>12,500 DH</h3>
+        </div>
+      </div>
+      <div class="stat-card">
+        <i class="fas fa-shopping-cart gold-icon"></i>
+        <div class="stat-info">
+          <p>Commandes</p>
+          <h3>48</h3>
+        </div>
+      </div>
+      <div class="stat-card">
+        <i class="fas fa-user-friends gold-icon"></i>
+        <div class="stat-info">
+          <p>Utilisateurs</p>
+          <h3>156</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="table-container shadow-sm">
+      <h4 class="mb-4">Dernières Commandes</h4>
+      <table class="table custom-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Client</th>
+            <th>Produit</th>
+            <th>Statut</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#001</td>
+            <td>Nouhaila Anissi</td>
+            <td>Bague Or 18k</td>
+            <td><span class="badge status-done">Livré</span></td>
+            <td>2,400 DH</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</div>
